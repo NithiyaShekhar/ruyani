@@ -800,6 +800,10 @@ export default function Ruyani() {
     getTotal,
     whatsappCheckout,
     openCheckoutForm,
+    comboCart,
+    increaseComboQty,
+    decreaseComboQty,
+    removeCombo,
   
     showCheckoutForm,
     setShowCheckoutForm,
@@ -892,83 +896,133 @@ export default function Ruyani() {
       )} */}
 
       {/* Navbar */}
-      <nav className="navbar">
-        <div className="nav-logo">
-          <img src="/images/fav.webp" alt="Ruyani Naturals Logo" className="nav-logo-icon" />
-          RUYANI NATURALS
-        </div>
+     
+      {/* Premium Navbar */}
+      <nav className="premium-navbar">
+        <Link to="/" className="premium-brand">
+          <img src="/images/fav.webp" alt="Ruyani Naturals" />
+          <span>
+            <strong>RUYANI</strong>
+            <small>N A T U R A L S</small>
+            <em>Crafted for Life's Essentials</em>
+          </span>
+        </Link>
 
-        <ul className="nav-links">
-         <li>
+        <div className="premium-nav-links">
+          <a href="#home">Home</a>
+
+          <div className="premium-shop-menu">
             <button
               type="button"
-              onClick={() => setActiveCategory("All")}
-              className="nav-link-button"
+              onClick={() => setIsDropdownOpen(prev => !prev)}
             >
-              Home
+              Shop <span>⌄</span>
             </button>
-          </li>
-          {/* <li>
-            <a href="#anniversary-sale">Anniversary Offers</a>
-          </li> */}
-          <li
-            className="dropdown"
-            onMouseEnter={() => setIsDropdownOpen(true)}
-            onMouseLeave={() => setIsDropdownOpen(false)}
-          >
-            <span 
-              className="dropdown-title" 
-              onClick={() => {
-                setActiveCategory("All");
-                setIsDropdownOpen(prev => !prev);
-              }} 
-              style={{ cursor: 'pointer' }}
-            >
-              Categories ▾
-            </span>
 
             {isDropdownOpen && (
-              <ul className="dropdown-menu">
-                <li><a href="#products" onClick={() => { setActiveCategory("Skin Care"); setIsDropdownOpen(false); }}>Skin Care</a></li>
-                <li><a href="#products" onClick={() => { setActiveCategory("Hair Care"); setIsDropdownOpen(false); }}>Hair Care</a></li>
-                <li><a href="#products" onClick={() => { setActiveCategory("Body Care"); setIsDropdownOpen(false); }}>Body Care</a></li>
-                <li><a href="#products" onClick={() => { setActiveCategory("Feminine Care"); setIsDropdownOpen(false); }}>Feminine Care</a></li>
-              </ul>
-            )}
-          </li>
-          <li>
-            <a href="#about">About Us</a>
-          </li>
-          <div className="cart-icon" onClick={() => setIsCartOpen(true)}>
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="26"
-              height="26"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <circle cx="9" cy="21" r="1" />
-              <circle cx="20" cy="21" r="1" />
-              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
-            </svg>
-
-            {cart.length > 0 && (
-              <span className="cart-badge">{cart.length}</span>
+              <div className="premium-dropdown">
+                <a href="#skincare" onClick={() => {
+                  setActiveCategory("Skin Care");
+                  setIsDropdownOpen(false);
+                }}>Skin Care</a>
+                <a href="#haircare" onClick={() => {
+                  setActiveCategory("Hair Care");
+                  setIsDropdownOpen(false);
+                }}>Hair Care</a>
+                <a href="#bodycare" onClick={() => {
+                  setActiveCategory("Body Care");
+                  setIsDropdownOpen(false);
+                }}>Body Care & Soaps</a>
+                <button onClick={() => {
+                  setActiveCategory("All");
+                  setIsDropdownOpen(false);
+                }}>All Products</button>
+              </div>
             )}
           </div>
-        </ul>
+
+          <Link to="/combos">Combos</Link>
+          <a href="#about">About Us</a>
+          <a href="#feedback">Journal</a>
+        </div>
+
+        <button
+          className="premium-cart-button"
+          onClick={() => setIsCartOpen(true)}
+          aria-label="Open cart"
+        >
+          ♡ <span>Cart</span>
+          {cart.length + comboCart.length > 0 && (
+            <b>{cart.length + comboCart.length}</b>
+          )}
+        </button>
       </nav>
 
-      {/* Hero Section */}
-      <header className="hero">
-        <div className="hero-content">
-          {/* <a href="#products" className="cta-btn">Discover Our Collection</a> */}
+      {/* Premium Split Hero */}
+      
+      <header className="premium-hero" id="home">
+        <div className="premium-hero-copy">
+          <span className="hero-eyebrow">RUYANI NATURALS</span>
+
+          <h1>Nature,<br />Rooted<br />in Tradition.</h1>
+
+          <p>
+            Handcrafted herbal essentials for
+            your skin, hair and everyday care.
+          </p>
+
+          <a href="#products" className="premium-hero-cta">
+            Explore Our Collection <span>→</span>
+          </a>
         </div>
+
+        
+        <div className="premium-hero-showcase">
+          <img
+            src="/images/ruyani-banner.png"
+            alt="Ruyani Naturals complete collection of herbal soaps, skincare, haircare and unisex hair dye"
+            className="premium-hero-banner"
+          />
+        </div>
+
       </header>
+
+      {/* Brand Values Strip */}
+      <section className="premium-values">
+        <div><span>❧</span> Plant-Based Ingredients</div>
+        <div><span>♧</span> Traditionally Inspired</div>
+        <div><span>◇</span> Thoughtfully Crafted</div>
+        <div><span>✧</span> Small Batch Handcrafted</div>
+      </section>
+
+
+
+      {/* Christmas & New Year Festive Banner */}
+      <section className="festive-banner">
+        <div className="festive-banner-content">
+          <span className="festive-tag">RUYANI NATURALS PRESENTS</span>
+
+          <h2>Celebrate the Season with Natural Care!</h2>
+
+          <p>
+            Make this Christmas & New Year extra special with
+            our handcrafted herbal soap collections.
+          </p>
+
+          <div className="festive-highlight">
+            Exclusive Soap Combos at Special Prices
+          </div>
+
+          <Link to="/combos" className="festive-cta">
+            Explore Festive Combos →
+          </Link>
+
+          <span className="festive-note">
+            Crafted with Love • Made with Nature
+          </span>
+        </div>
+      </section>
+
 
       {/* Shimmering Launch Marquee */}
       <div className="shimmer-marquee-wrapper">
@@ -1271,6 +1325,7 @@ export default function Ruyani() {
         <div className="overlay" onClick={() => setIsCartOpen(false)}></div>
       )}
 
+     
       {/* Cart Drawer */}
       <div className={`cart-drawer ${isCartOpen ? "open" : ""}`}>
         <div className="cart-header">
@@ -1278,22 +1333,24 @@ export default function Ruyani() {
           <button onClick={() => setIsCartOpen(false)}>✕</button>
         </div>
 
-        {cart.length === 0 ? (
+        {cart.length === 0 && comboCart.length === 0 ? (
           <p className="empty-cart">Your cart is empty</p>
         ) : (
           <>
             <div className="cart-items-list">
+
+              {/* Regular Products */}
               {cart.map((item) => (
                 <div key={item.id} className="cart-item">
-                  {/* Product Image */}
-                  <img src={item.img} alt={item.name} loading="lazy" decoding="async" className="cart-item-img" />
+                  <img
+                    src={item.img}
+                    alt={item.name}
+                    className="cart-item-img"
+                  />
 
-                  {/* Product Details */}
                   <div className="cart-item-details">
                     <h4>{item.name}</h4>
-                    <p>
-                      {item.qty} × ₹{item.price}
-                    </p>
+                    <p>{item.qty} × ₹{item.price}</p>
 
                     <div className="qty-controls">
                       <button onClick={() => decreaseQty(item.id)}>
@@ -1304,26 +1361,13 @@ export default function Ruyani() {
 
                       <button
                         onClick={() => increaseQty(item.id)}
-                        disabled={
-                          item.qty >= Number(item.stock_quantity)
-                        }
-                        style={{
-                          cursor:
-                            item.qty >= Number(item.stock_quantity)
-                              ? "not-allowed"
-                              : "pointer",
-                          opacity:
-                            item.qty >= Number(item.stock_quantity)
-                              ? 0.5
-                              : 1,
-                        }}
+                        disabled={item.qty >= Number(item.stock_quantity)}
                       >
                         +
                       </button>
                     </div>
                   </div>
 
-                  {/* Remove Button */}
                   <button
                     className="remove-btn"
                     onClick={() => removeItem(item.id)}
@@ -1332,17 +1376,73 @@ export default function Ruyani() {
                   </button>
                 </div>
               ))}
+
+              {/* Combo Products */}
+             
+            {comboCart.map((combo) => (
+              <div key={combo.variantKey || combo.combo_code} className="cart-item">
+                <img
+                  src={combo.images?.[0] || combo.img}
+                  alt={combo.name}
+                  className="cart-item-img"
+                />
+
+                <div className="cart-item-details">
+                  <h4>{combo.name}</h4>
+
+                  <p>
+                    {combo.qty} × ₹{combo.price}
+                  </p>
+
+                  {combo.selectedProducts?.length > 0 && (
+                    <p className="combo-selected-products">
+                      Selected: {combo.selectedProducts.join(", ")}
+                    </p>
+                  )}
+
+                  <div className="qty-controls">
+                    <button
+                      onClick={() => decreaseComboQty(combo.variantKey)}
+                    >
+                      -
+                    </button>
+
+                    <span>{combo.qty}</span>
+
+                    <button
+                      onClick={() => increaseComboQty(combo.variantKey)}
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+
+                <button
+                  className="remove-btn"
+                  onClick={() => removeCombo(combo.variantKey)}
+                >
+                  Remove
+                </button>
+              </div>
+            ))}
+
+
             </div>
 
             <div className="cart-footer">
               <h4>Total: Rs. {getTotal()}</h4>
-              <button className="checkout-btn" onClick={openCheckoutForm}>
+
+              <button
+                className="checkout-btn"
+                onClick={openCheckoutForm}
+              >
                 Checkout on WhatsApp
               </button>
             </div>
           </>
         )}
       </div>
+
 
       {/* Why Us */}
       <section className="why-us">
