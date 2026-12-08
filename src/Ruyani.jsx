@@ -8,7 +8,7 @@ const WHATSAPP_NUMBER = "919629888703";
  const fallbackProducts = [
     {
       id: 1,
-      img: "images/kumcream.png",
+      img: "images/kumcream.webp",
       name: "Kumkumadi Cream",
       desc: "Pure Kumkumadi miracle cream – handmade with real saffron for visible glow in few days.",
       price: 250,
@@ -119,7 +119,7 @@ const WHATSAPP_NUMBER = "919629888703";
     // },
     {
       id: 6,
-      img: "images/kumkumadifacewash.png",
+      img: "images/kumkumadifacewash.webp",
       name: "Kumkumadi Face Wash",
       desc: "Enriched with kumkumadi ingredients to brighten skin, remove impurities, and give a radiant glow.",
       price: 195,
@@ -140,7 +140,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 7,
-      img: "images/Coffeefacewash.png",
+      img: "images/Coffeefacewash.webp",
       name: "Coffee Glow Face Wash",
       desc: "Energizing coffee face wash that deeply cleanses, removes excess oil, and gives an instant natural glow.",
       price: 195,
@@ -161,7 +161,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 8,
-      img: "images/charcoalsoap.png",
+      img: "images/charcoalsoap.webp",
       name: "Charcoal Soap",
       desc: "Activated charcoal soap that deeply cleanses pores, removes impurities, and leaves skin fresh and clear.",
       price: 110,
@@ -182,7 +182,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 9,
-      img: "images/kuppaimenisoap.png",
+      img: "images/kuppaimenisoap.webp",
       name: "Kuppaimeni Soap",
       desc: "Herbal kuppaimeni soap that helps reduce acne, soothe skin, and promote a clear, healthy complexion.",
       price: 110,
@@ -203,7 +203,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 10,
-      img: "images/herbal hairoil.png",
+      img: "images/herbal hairoil.webp",
       name: "Advanced Hair Regrowth Oil",
       desc: "Powerful herbal oil that strengthens roots, reduces hair fall, and supports healthy hair regrowth.",
       price: 210,
@@ -224,7 +224,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 11,
-      img: "images/herbal hairdye.png",
+      img: "images/herbal hairdye.webp",
       name: "Organic Herbal Hair Dye",
       desc: "100% herbal hair dye that naturally colors hair while nourishing and protecting it from damage.",
       price: 299,
@@ -247,7 +247,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 12,
-      img: "images/dandruff oil.png",
+      img: "images/dandruff oil.webp",
       name: "Anti-dandruff Hair Oil",
       desc: "Herbal oil that controls dandruff, soothes itchy scalp, and keeps hair healthy and flake-free.",
       price: 220,
@@ -332,7 +332,7 @@ const WHATSAPP_NUMBER = "919629888703";
     // },
     {
       id: 16,
-      img: "images/moringashampoo.png",
+      img: "images/moringashampoo.webp",
       name: "Moringa Shampoo",
       desc: "Enriched with moringa extracts to strengthen roots, control hair fall, and leave hair soft and healthy.",
       price: 210,
@@ -353,7 +353,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 17,
-      img: "images/Rosepetalssoap.png",
+      img: "images/Rosepetalssoap.webp",
       name: "Rose Petals Soap",
       desc: "Gentle rose petals soap that hydrates skin, soothes irritation, and leaves a soft natural glow.",
       price: 110,
@@ -374,7 +374,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 18,
-      img: "images/kumkumadi soap.png",
+      img: "images/kumkumadi soap.webp",
       name: "Kumkumadi Soap",
       desc: "Kumkumadi soap enriched with saffron to brighten skin, reduce dullness, and enhance natural glow.",
       price: 110,
@@ -396,7 +396,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 19,
-      img: "images/redwine soap.png",
+      img: "images/redwine soap.webp",
       name: "Red Wine Soap",
       desc: "Red wine soap rich in antioxidants that helps rejuvenate skin and improve overall skin texture.",
       price: 110,
@@ -439,7 +439,7 @@ const WHATSAPP_NUMBER = "919629888703";
     // },
     {
       id: 21,
-      img: "images/lipbalm.png",
+      img: "images/lipbalm.webp",
       name: "Berry red Lip Balm",
       desc: "Infused with natural oils to hydrate, heal dry lips, and give a rich berry tint.",
       price: 160,
@@ -460,7 +460,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 22,
-      img: "images/beetroot_lipbalm.png",
+      img: "images/beetroot_lipbalm.webp",
       name: "Beetroot Lip Balm",
       desc: "Enriched with beetroot and natural oils to moisturize, heal dry lips, and enhance natural lip color.",
       price: 160,
@@ -482,7 +482,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 23,
-      img: "images/hairpack.png",
+      img: "images/hairpack.webp",
       name: "Herbal Hairpack",
       desc: "A nourishing herbal hair pack that strengthens roots, controls hair fall, and restores natural shine.",
       price: 80,
@@ -504,7 +504,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 24,
-      img: "images/bodymoisturizer.png",
+      img: "images/bodymoisturizer.webp",
       name: "Almond Body Moisturizer",
       desc: "Deeply hydrating almond body moisturizer that leaves skin soft, smooth, and nourished all day long.",
       price: 250,
@@ -526,7 +526,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 25,
-      img: "images/shimmer_cream.png",
+      img: "images/shimmer_cream.webp",
       name: "Shimmer Face Cream",
       desc: "A luxurious face cream with a subtle shimmer for an instant glow and deep hydration.",
       // originalPrice: 380,
@@ -549,7 +549,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 26,
-      img: "images/crack balm.png",
+      img: "images/crack balm.webp",
       name: "Crack Healing Balm",
       desc: "A rich herbal balm that deeply moisturizes, repairs cracked heels, relieves dryness, and promotes smoother, healthier-looking skin.",
       price: 199,
@@ -572,7 +572,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 27,
-      img: "images/detan face pack.png",
+      img: "images/detan face pack.webp",
       name: "Detan Face Pack",
       desc: "Specially crafted face pack to remove tan, deep cleanse pores, and restore natural skin brightness.",
       price: 220,
@@ -595,7 +595,7 @@ const WHATSAPP_NUMBER = "919629888703";
     },
     {
       id: 28,
-      img: "images/manjista soap.png",
+      img: "images/manjista soap.webp",
       name: "Manjista Soap",
       desc: "A gentle herbal soap enriched with Manjista powder and nourishing oils to cleanse, nourish, and support a naturally even-looking complexion.",
       price: 120,
@@ -800,6 +800,10 @@ export default function Ruyani() {
     getTotal,
     whatsappCheckout,
     openCheckoutForm,
+    comboCart,
+    increaseComboQty,
+    decreaseComboQty,
+    removeCombo,
   
     showCheckoutForm,
     setShowCheckoutForm,
@@ -892,83 +896,133 @@ export default function Ruyani() {
       )} */}
 
       {/* Navbar */}
-      <nav className="navbar">
-        <div className="nav-logo">
-          <img src="images/fav.png" alt="Ruyani Naturals Logo" className="nav-logo-icon" />
-          RUYANI NATURALS
-        </div>
+     
+      {/* Premium Navbar */}
+      <nav className="premium-navbar">
+        <Link to="/" className="premium-brand">
+          <img src="/images/fav.webp" alt="Ruyani Naturals" />
+          <span>
+            <strong>RUYANI</strong>
+            <small>N A T U R A L S</small>
+            <em>Crafted for Life's Essentials</em>
+          </span>
+        </Link>
 
-        <ul className="nav-links">
-         <li>
+        <div className="premium-nav-links">
+          <a href="#home">Home</a>
+
+          <div className="premium-shop-menu">
             <button
               type="button"
-              onClick={() => setActiveCategory("All")}
-              className="nav-link-button"
+              onClick={() => setIsDropdownOpen(prev => !prev)}
             >
-              Home
+              Shop <span>⌄</span>
             </button>
-          </li>
-          {/* <li>
-            <a href="#anniversary-sale">Anniversary Offers</a>
-          </li> */}
-          <li
-            className="dropdown"
-            onMouseEnter={() => setIsDropdownOpen(true)}
-            onMouseLeave={() => setIsDropdownOpen(false)}
-          >
-            <span 
-              className="dropdown-title" 
-              onClick={() => {
-                setActiveCategory("All");
-                setIsDropdownOpen(prev => !prev);
-              }} 
-              style={{ cursor: 'pointer' }}
-            >
-              Categories ▾
-            </span>
 
             {isDropdownOpen && (
-              <ul className="dropdown-menu">
-                <li><a href="#products" onClick={() => { setActiveCategory("Skin Care"); setIsDropdownOpen(false); }}>Skin Care</a></li>
-                <li><a href="#products" onClick={() => { setActiveCategory("Hair Care"); setIsDropdownOpen(false); }}>Hair Care</a></li>
-                <li><a href="#products" onClick={() => { setActiveCategory("Body Care"); setIsDropdownOpen(false); }}>Body Care</a></li>
-                <li><a href="#products" onClick={() => { setActiveCategory("Feminine Care"); setIsDropdownOpen(false); }}>Feminine Care</a></li>
-              </ul>
-            )}
-          </li>
-          <li>
-            <a href="#about">About Us</a>
-          </li>
-          <div className="cart-icon" onClick={() => setIsCartOpen(true)}>
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="26"
-              height="26"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <circle cx="9" cy="21" r="1" />
-              <circle cx="20" cy="21" r="1" />
-              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
-            </svg>
-
-            {cart.length > 0 && (
-              <span className="cart-badge">{cart.length}</span>
+              <div className="premium-dropdown">
+                <a href="#skincare" onClick={() => {
+                  setActiveCategory("Skin Care");
+                  setIsDropdownOpen(false);
+                }}>Skin Care</a>
+                <a href="#haircare" onClick={() => {
+                  setActiveCategory("Hair Care");
+                  setIsDropdownOpen(false);
+                }}>Hair Care</a>
+                <a href="#bodycare" onClick={() => {
+                  setActiveCategory("Body Care");
+                  setIsDropdownOpen(false);
+                }}>Body Care & Soaps</a>
+                <button onClick={() => {
+                  setActiveCategory("All");
+                  setIsDropdownOpen(false);
+                }}>All Products</button>
+              </div>
             )}
           </div>
-        </ul>
+
+          <Link to="/combos">Combos</Link>
+          <a href="#about">About Us</a>
+          <a href="#feedback">Journal</a>
+        </div>
+
+        <button
+          className="premium-cart-button"
+          onClick={() => setIsCartOpen(true)}
+          aria-label="Open cart"
+        >
+          ♡ <span>Cart</span>
+          {cart.length + comboCart.length > 0 && (
+            <b>{cart.length + comboCart.length}</b>
+          )}
+        </button>
       </nav>
 
-      {/* Hero Section */}
-      <header className="hero">
-        <div className="hero-content">
-          {/* <a href="#products" className="cta-btn">Discover Our Collection</a> */}
+      {/* Premium Split Hero */}
+      
+      <header className="premium-hero" id="home">
+        <div className="premium-hero-copy">
+          <span className="hero-eyebrow">RUYANI NATURALS</span>
+
+          <h1>Nature,<br />Rooted<br />in Tradition.</h1>
+
+          <p>
+            Handcrafted herbal essentials for
+            your skin, hair and everyday care.
+          </p>
+
+          <a href="#products" className="premium-hero-cta">
+            Explore Our Collection <span>→</span>
+          </a>
         </div>
+
+        
+        <div className="premium-hero-showcase">
+          <img
+            src="/images/ruyani-banner.png"
+            alt="Ruyani Naturals complete collection of herbal soaps, skincare, haircare and unisex hair dye"
+            className="premium-hero-banner"
+          />
+        </div>
+
       </header>
+
+      {/* Brand Values Strip */}
+      <section className="premium-values">
+        <div><span>❧</span> Plant-Based Ingredients</div>
+        <div><span>♧</span> Traditionally Inspired</div>
+        <div><span>◇</span> Thoughtfully Crafted</div>
+        <div><span>✧</span> Small Batch Handcrafted</div>
+      </section>
+
+
+
+      {/* Christmas & New Year Festive Banner */}
+      <section className="festive-banner">
+        <div className="festive-banner-content">
+          <span className="festive-tag">RUYANI NATURALS PRESENTS</span>
+
+          <h2>Celebrate the Season with Natural Care!</h2>
+
+          <p>
+            Make this Christmas & New Year extra special with
+            our handcrafted herbal soap collections.
+          </p>
+
+          <div className="festive-highlight">
+            Exclusive Soap Combos at Special Prices
+          </div>
+
+          <Link to="/combos" className="festive-cta">
+            Explore Festive Combos →
+          </Link>
+
+          <span className="festive-note">
+            Crafted with Love • Made with Nature
+          </span>
+        </div>
+      </section>
+
 
       {/* Shimmering Launch Marquee */}
       <div className="shimmer-marquee-wrapper">
@@ -977,7 +1031,7 @@ export default function Ruyani() {
             <div className="marquee-group" key={i}>
               <div className="marquee-item brand">RUYANI</div>
               <div className="marquee-item launch-tag">SHIMMER CREAM • NEW LAUNCH - ORDER NOW</div>
-              <img src="images/shimmer_cream.png" alt="Shimmer Cream" className="marquee-prod-img" />
+              <img src="/images/shimmer_cream.webp" alt="Shimmer Cream" className="marquee-prod-img" />
               <div className="marquee-item ingredients">
                 <span>Aloe Vera</span>
                 <span className="dot"></span>
@@ -1141,7 +1195,7 @@ export default function Ruyani() {
                   <div className="product-card" key={p.id}>
                     {p.badge && <span className="product-badge">{p.badge}</span>}
                     <Link to={`/product/${p.id}`} style={{ textDecoration: 'none', color: 'inherit' }}>
-                      <img src={p.img} alt={p.name} className={p.category === "Feminine Care" ? "feminine-product-image" : ""}/>
+                      <img src={p.img} alt={p.name} loading="lazy" decoding="async" className={p.category === "Feminine Care" ? "feminine-product-image" : ""}/>
                     </Link>
                     <div className="product-info">
                       <Link to={`/product/${p.id}`} style={{ textDecoration: 'none', color: 'inherit' }}>
@@ -1271,6 +1325,7 @@ export default function Ruyani() {
         <div className="overlay" onClick={() => setIsCartOpen(false)}></div>
       )}
 
+     
       {/* Cart Drawer */}
       <div className={`cart-drawer ${isCartOpen ? "open" : ""}`}>
         <div className="cart-header">
@@ -1278,22 +1333,24 @@ export default function Ruyani() {
           <button onClick={() => setIsCartOpen(false)}>✕</button>
         </div>
 
-        {cart.length === 0 ? (
+        {cart.length === 0 && comboCart.length === 0 ? (
           <p className="empty-cart">Your cart is empty</p>
         ) : (
           <>
             <div className="cart-items-list">
+
+              {/* Regular Products */}
               {cart.map((item) => (
                 <div key={item.id} className="cart-item">
-                  {/* Product Image */}
-                  <img src={item.img} alt={item.name} className="cart-item-img" />
+                  <img
+                    src={item.img}
+                    alt={item.name}
+                    className="cart-item-img"
+                  />
 
-                  {/* Product Details */}
                   <div className="cart-item-details">
                     <h4>{item.name}</h4>
-                    <p>
-                      {item.qty} × ₹{item.price}
-                    </p>
+                    <p>{item.qty} × ₹{item.price}</p>
 
                     <div className="qty-controls">
                       <button onClick={() => decreaseQty(item.id)}>
@@ -1304,26 +1361,13 @@ export default function Ruyani() {
 
                       <button
                         onClick={() => increaseQty(item.id)}
-                        disabled={
-                          item.qty >= Number(item.stock_quantity)
-                        }
-                        style={{
-                          cursor:
-                            item.qty >= Number(item.stock_quantity)
-                              ? "not-allowed"
-                              : "pointer",
-                          opacity:
-                            item.qty >= Number(item.stock_quantity)
-                              ? 0.5
-                              : 1,
-                        }}
+                        disabled={item.qty >= Number(item.stock_quantity)}
                       >
                         +
                       </button>
                     </div>
                   </div>
 
-                  {/* Remove Button */}
                   <button
                     className="remove-btn"
                     onClick={() => removeItem(item.id)}
@@ -1332,17 +1376,73 @@ export default function Ruyani() {
                   </button>
                 </div>
               ))}
+
+              {/* Combo Products */}
+             
+            {comboCart.map((combo) => (
+              <div key={combo.variantKey || combo.combo_code} className="cart-item">
+                <img
+                  src={combo.images?.[0] || combo.img}
+                  alt={combo.name}
+                  className="cart-item-img"
+                />
+
+                <div className="cart-item-details">
+                  <h4>{combo.name}</h4>
+
+                  <p>
+                    {combo.qty} × ₹{combo.price}
+                  </p>
+
+                  {combo.selectedProducts?.length > 0 && (
+                    <p className="combo-selected-products">
+                      Selected: {combo.selectedProducts.join(", ")}
+                    </p>
+                  )}
+
+                  <div className="qty-controls">
+                    <button
+                      onClick={() => decreaseComboQty(combo.variantKey)}
+                    >
+                      -
+                    </button>
+
+                    <span>{combo.qty}</span>
+
+                    <button
+                      onClick={() => increaseComboQty(combo.variantKey)}
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+
+                <button
+                  className="remove-btn"
+                  onClick={() => removeCombo(combo.variantKey)}
+                >
+                  Remove
+                </button>
+              </div>
+            ))}
+
+
             </div>
 
             <div className="cart-footer">
               <h4>Total: Rs. {getTotal()}</h4>
-              <button className="checkout-btn" onClick={openCheckoutForm}>
+
+              <button
+                className="checkout-btn"
+                onClick={openCheckoutForm}
+              >
                 Checkout on WhatsApp
               </button>
             </div>
           </>
         )}
       </div>
+
 
       {/* Why Us */}
       <section className="why-us">

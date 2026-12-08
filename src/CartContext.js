@@ -9,6 +9,10 @@ export const CartProvider = ({ children }) => {
     const saved = localStorage.getItem("ruyani_cart");
     return saved ? JSON.parse(saved) : [];
   });
+  const [comboCart, setComboCart] = useState(() => {
+    const saved = localStorage.getItem("ruyani_combo_cart");
+    return saved ? JSON.parse(saved) : [];
+  });
 
   const [isCartOpen, setIsCartOpen] = useState(false);
 
@@ -23,6 +27,10 @@ export const CartProvider = ({ children }) => {
   useEffect(() => {
     localStorage.setItem("ruyani_cart", JSON.stringify(cart));
   }, [cart]);
+
+  useEffect(() => {
+    localStorage.setItem("ruyani_combo_cart", JSON.stringify(comboCart));
+  }, [comboCart]);
 
   // Add product to cart
   const addToCart = (product, quantity = 1) => {
@@ -98,19 +106,27 @@ export const CartProvider = ({ children }) => {
   };
 
   // Calculate total
-  const getTotal = () =>
-    cart.reduce(
+  const getTotal = () => {
+    const productTotal = cart.reduce(
       (sum, item) => sum + item.price * item.qty,
       0
     );
+  
+    const comboTotal = comboCart.reduce(
+      (sum, item) => sum + item.price * item.qty,
+      0
+    );
+  
+    return productTotal + comboTotal;
+  };
 
   // Open checkout form
   const openCheckoutForm = () => {
-    if (cart.length === 0) {
+    if (cart.length === 0 && comboCart.length === 0) {
       alert("Your cart is empty.");
       return;
     }
-
+  
     setShowCheckoutForm(true);
   };
 
@@ -125,7 +141,7 @@ export const CartProvider = ({ children }) => {
     customerPhone,
     customerAddress
   ) => {
-    if (cart.length === 0) {
+    if (cart.length === 0 && comboCart.length === 0) {
       alert("Your cart is empty.");
       return;
     }
@@ -146,6 +162,11 @@ export const CartProvider = ({ children }) => {
               product_id: item.id,
               quantity: item.qty,
             })),
+            combos: comboCart.map((item) => ({
+              combo_code: item.combo_code,
+              quantity: item.qty,
+              selected_products: item.selectedProducts || item.products || [],
+            })),
           }),
         }
       );
@@ -158,14 +179,24 @@ export const CartProvider = ({ children }) => {
       }
 
       // Prepare WhatsApp message
-      const message = cart
+      const productMessage = cart
         .map(
           (item, i) =>
-            `${i + 1}. ${item.name} (Qty: ${item.qty}) - Rs.${
-              item.price * item.qty
-            }`
-        )
-        .join("\n");
+            `${i + 1}. ${item.name} (Qty: ${item.qty}) - Rs.${item.price * item.qty}`
+        );
+
+      
+      const comboMessage = comboCart.map((item) => {
+        const selected = item.selectedProducts || item.products || [];
+
+        return `${item.name}
+      Selected Products: ${selected.join(", ")}
+      Qty: ${item.qty}
+      Price: Rs.${item.price * item.qty}`;
+      });
+
+
+      const message = [...productMessage, ...comboMessage].join("\n");
 
       const finalMessage = `Hello Ruyani,
 
@@ -187,6 +218,7 @@ Please confirm my order.`;
 
       // Clear cart
       setCart([]);
+      setComboCart([]);
       setIsCartOpen(false);
       setShowCheckoutForm(false);
 
@@ -205,6 +237,72 @@ Please confirm my order.`;
     }
   };
 
+  
+      // Add combo - keep different selections as separate cart items
+      const addCombo = (combo, quantity = 1) => {
+        const selectedProducts = combo.selectedProducts || combo.products || [];
+
+        const variantKey =
+          combo.variantKey ||
+          `${combo.combo_code}-${selectedProducts.join("|")}`;
+
+        setComboCart((prev) => {
+          const existing = prev.find(
+            (item) => item.variantKey === variantKey
+          );
+
+          if (existing) {
+            return prev.map((item) =>
+              item.variantKey === variantKey
+                ? { ...item, qty: item.qty + quantity }
+                : item
+            );
+          }
+
+          return [
+            ...prev,
+            {
+              ...combo,
+              selectedProducts,
+              variantKey,
+              qty: quantity,
+            },
+          ];
+        });
+      };
+
+      // Increase selected combo quantity
+      const increaseComboQty = (variantKey) => {
+        setComboCart((prev) =>
+          prev.map((item) =>
+            item.variantKey === variantKey
+              ? { ...item, qty: item.qty + 1 }
+              : item
+          )
+        );
+      };
+
+      // Decrease selected combo quantity
+      const decreaseComboQty = (variantKey) => {
+        setComboCart((prev) =>
+          prev
+            .map((item) =>
+              item.variantKey === variantKey
+                ? { ...item, qty: item.qty - 1 }
+                : item
+            )
+            .filter((item) => item.qty > 0)
+        );
+      };
+
+      // Remove selected combo
+      const removeCombo = (variantKey) => {
+        setComboCart((prev) =>
+          prev.filter((item) => item.variantKey !== variantKey)
+        );
+      };
+
+
   return (
     <CartContext.Provider
       value={{
@@ -218,6 +316,11 @@ Please confirm my order.`;
         decreaseQty,
         removeItem,
         getTotal,
+        comboCart,
+        addCombo,
+        increaseComboQty,
+        decreaseComboQty,
+        removeCombo,
 
         // Checkout
         showCheckoutForm,

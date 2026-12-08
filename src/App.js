@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Ruyani from "./Ruyani";
 import ProductDetails from "./ProductDetails";
 import { CartProvider } from "./CartContext";
+import Combos from "./Combos";
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Ruyani />} />
           <Route path="/product/:id" element={<ProductDetails />} />
+          <Route path="/combos" element={<Combos />} />
         </Routes>
       </Router>
     </CartProvider>

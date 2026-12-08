@@ -30,7 +30,8 @@ class Order(Base):
     customer_phone: Mapped[str] = mapped_column(String(30), nullable=False)
     customer_address: Mapped[str] = mapped_column(Text,nullable=False)
     total_amount: Mapped[float] = mapped_column(Float, nullable=False)
-
+    discount_amount: Mapped[float] = mapped_column(Float, nullable=False, default=0)
+    combo_summary: Mapped[str | None] = mapped_column(Text, nullable=True)
 
 class OrderItem(Base):
     __tablename__ = "order_items"
